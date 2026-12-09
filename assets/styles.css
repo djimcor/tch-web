@@ -591,3 +591,41 @@ section { padding: 72px 0; }
 .hub-header .hub-nav { margin-left: auto; }
 .hub-header .lang-switch { margin-left: 18px; }
 html[lang="es-ES"] .brand-desc { display: none !important; }
+
+/* ==========================================================
+   For individuals — neutral Tech Coaching Hub frame.
+   Not a third brand: no teal, no steel accents; dark ink + light grey.
+   ========================================================== */
+.btn-dark { background: #0B1F3A; color: #FFFFFF; }
+.btn-dark:hover { background: #16305A; }
+.card-individuals { background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 6px solid #0B1F3A; color: #3F4A5C; display: grid; gap: 8px 48px; align-items: center; }
+@media (min-width: 880px) { .card-individuals { grid-column: 1 / -1; grid-template-columns: 1.3fr 1fr; } }
+.card-individuals .who { color: #3F4A5C; }
+.card-individuals h2 { color: #0B1F3A; }
+.card-individuals .ind-text { display: flex; flex-direction: column; }
+.card-individuals .ind-text p { margin-bottom: 22px; }
+.card-individuals .check-list { margin: 0; }
+.card-individuals .check-list svg { color: #0B1F3A; }
+@media (max-width: 879px) {
+  .card-individuals { gap: 0; }
+  .card-individuals .ind-text { display: contents; }
+  .card-individuals .ind-text p { margin-bottom: 10px; }
+  .card-individuals .check-list { order: 5; margin: 0 0 24px; }
+  .card-individuals .ind-text .btn { order: 9; justify-self: start; }
+}
+.ind .btn-primary { background: #0B1F3A; box-shadow: none; }
+.ind .btn-primary:hover { background: #16305A; }
+.ind .icon { background: #F3F4F6; color: #0B1F3A; }
+.ind .eyebrow::before { background: #0B1F3A; }
+.ind .step-num { background: #0B1F3A; color: #FFFFFF; }
+.ind .note svg { color: #0B1F3A; }
+.ind .section-alt { background: #F3F4F6; }
+.svc-grid.one { grid-template-columns: 1fr; max-width: 560px; }
+.ind .eyebrow { color: #3F4A5C; }
+.ind .link-arrow { color: #0B1F3A; text-decoration: underline; text-decoration-color: #C9CED6; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.ind .section-alt .icon { background: #FFFFFF; border: 1px solid #E5E7EB; }
+.ind-band { display: grid; gap: 22px; align-items: center; background: #F3F4F6; border-radius: 24px; padding: 32px 24px; }
+.ind-band h2 { margin-bottom: 8px; }
+.ind-band p { margin: 0; }
+.ind-band-actions { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+@media (min-width: 860px) { .ind-band { grid-template-columns: 1.3fr 1fr; padding: 40px 44px; } }
